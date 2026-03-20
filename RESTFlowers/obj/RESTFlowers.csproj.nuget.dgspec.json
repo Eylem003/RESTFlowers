@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/eylem/RiderProjects/RESTFlowers/RESTFlowers/RESTFlowers.csproj": {}
+  },
+  "projects": {
+    "/Users/eylem/RiderProjects/RESTFlowers/RESTFlowers/RESTFlowers.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/eylem/RiderProjects/RESTFlowers/RESTFlowers/RESTFlowers.csproj",
+        "projectName": "RESTFlowers",
+        "projectPath": "/Users/eylem/RiderProjects/RESTFlowers/RESTFlowers/RESTFlowers.csproj",
+        "packagesPath": "/Users/eylem/.nuget/packages/",
+        "outputPath": "/Users/eylem/RiderProjects/RESTFlowers/RESTFlowers/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/eylem/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.13, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.OpenApi": {
+              "target": "Package",
+              "version": "[3.4.0, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[10.1.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.311/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

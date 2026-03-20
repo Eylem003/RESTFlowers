@@ -1,0 +1,6 @@
+@RESTFlowers_HostAddress = http://localhost:5034
+
+GET {{RESTFlowers_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
